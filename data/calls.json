@@ -1,0 +1,344 @@
+{
+  "calls": [
+    {
+      "id": "archaive-2026-27",
+      "titulo": "ARCHAIVE · International Open Call for Artists 2026/27",
+      "organizacion": "ARCHAIVE (consorcio de 5 socios europeos)",
+      "ciudad": "Reus (host España) / varias sedes europeas",
+      "pais": "España / Italia / Portugal / Países Bajos / Alemania",
+      "disciplina": [
+        "arte",
+        "arte_digital",
+        "media_art",
+        "ia_generativa"
+      ],
+      "tipo": "Residencia de artista (presencial o híbrida según host)",
+      "deadline": "2026-12-14T23:55:00+01:00",
+      "periodo_residencia": "2027 según host: NewArt Foundation (Reus, España) presencial 3 semanas mar-jun 2027; MEET (Italia) híbrida abr-oct 2027; Museu Zer0 (Portugal) presencial 2 semanas oct-nov 2027 (TBC); Sound & Vision (Países Bajos) híbrida 6 meses abr/may-oct 2027; Public Art Lab (Alemania) híbrida, fechas flexibles",
+      "dotacion": "Fee de artista 5.000 € por artista seleccionado (18 artistas); viaje y alojamiento por confirmar según la call; apoyo curatorial y al menos 10 h de mentoría técnica por artista",
+      "fee_postulacion": "",
+      "elegibilidad": "Artistas emergentes y mid-career, mínimo 18 años, medios digitales y analógicos, con proyecto de compromiso crítico/creativo con archivos e IA generativa; postulación en inglés",
+      "requisitos": "Elegir 1 challenge principal (de 8, en 4 clusters) y opcionalmente uno secundario; rankear 3 hosts preferidos. Propuesta escrita PDF máx. 2 págs. (incl. statement de uso de IA máx. 300 palabras), portfolio hasta 4 obras, video máx. 1 min en inglés, CV PDF 1 pág.; declaraciones en la plataforma CMT",
+      "link_call": "https://archaive.eu/news/international-open-call-for-artists/#overview",
+      "donde_postular": "Plataforma CMT: https://cmt3.research.microsoft.com/User/Login?ReturnUrl=%2FArchaive2026 (crear cuenta, verificar email, Create New Submission; editable hasta el deadline). Consultas: call@archaive.eu",
+      "fuente": {
+        "nombre": "ARCHAIVE — International Open Call for Artists 2026/27",
+        "url": "https://archaive.eu/news/international-open-call-for-artists/#overview"
+      },
+      "estado": "cerrada",
+      "fecha_detectada": "2026-12-13",
+      "ultima_verificacion": "2026-12-15",
+      "notas": "CERRADA: deadline 2026-12-14 23:55 CET vencido; verificada el 2026-12-15 en archaive.eu. Resultados hasta el 2027-02-26. No consta postulación de HARTO."
+    },
+    {
+      "id": "hangar-residencias-programa-2027-28",
+      "titulo": "Convocatoria de residencias de programa 2027-28 (12 meses) en Hangar | Modalidad sin taller",
+      "organizacion": "Hangar",
+      "ciudad": "Barcelona",
+      "pais": "España",
+      "disciplina": [
+        "arte",
+        "artes_visuales"
+      ],
+      "tipo": "Residencia de programa, 12 meses, modalidad sin taller",
+      "deadline": "2027-01-24T23:59:00+01:00",
+      "periodo_residencia": "12 meses, mayo 2027 a abril 2028; 6 plazas; resultados a finales de febrero de 2027",
+      "dotacion": "Residencia totalmente subvencionada, sin fee; sin dotación monetaria indicada en las bases. Incluye actividades de comunidad, espacios compartidos y recursos técnicos, acompañamiento del equipo y del jurado, posible producción con presupuesto negociado caso a caso y fee si participa en actividades del programa. Viaje y manutención en Barcelona por cuenta del artista; Hangar no da alojamiento",
+      "fee_postulacion": "",
+      "elegibilidad": "Artistas individuales o colectivos de prácticas de arte contemporáneo, cualquier nacionalidad, que no necesiten taller y quieran implicarse en los programas y la comunidad de Hangar; una solicitud por persona/colectivo",
+      "requisitos": "Un solo PDF (máx. 5 MB) con: datos personales y foto de DNI/pasaporte, artist statement (máx. 2.500 caracteres), CV (máx. 2.500 caracteres), carta de motivación (máx. 3.200 caracteres: ¿por qué Hangar?, ¿por qué ahora?, ¿por qué residencia de programa?), dossier gráfico de máx. 5 obras y web personal si aplica. No se acepta material adicional",
+      "link_call": "https://hangar.org/es/convocatories-3/residencies-de-programa-27-28/",
+      "donde_postular": "Formulario oficial enlazado como «este formulario» en la página de la convocatoria: https://hangar.org/es/convocatories-3/residencies-de-programa-27-28/",
+      "fuente": {
+        "nombre": "Hangar — convocatoria oficial",
+        "url": "https://hangar.org/es/convocatories-3/residencies-de-programa-27-28/"
+      },
+      "estado": "vigente",
+      "fecha_detectada": "2026-12-13",
+      "ultima_verificacion": "2026-12-15",
+      "notas": "Verificada en hangar.org: plazo domingo 24 de enero de 2027, 23:59; 6 plazas, mayo 2027-abril 2028, sin taller y sin dotación monetaria indicada. HOY 2026-12-15 12:00 sesión informativa online en https://jitsi.hangar.org/residenciaprograma (otra el 2027-01-11 15:30)."
+    },
+    {
+      "id": "culture-moves-europe-movilidad-individual-2026-27",
+      "titulo": "Culture Moves Europe · Call for Individual Mobility 2026–2027",
+      "organizacion": "Comisión Europea (Creative Europe) / Goethe-Institut",
+      "ciudad": "Otro país Creative Europe (con socio internacional)",
+      "pais": "Europa",
+      "disciplina": [
+        "arte",
+        "arte_digital"
+      ],
+      "tipo": "Ayuda de movilidad individual (no residencia con estudio)",
+      "deadline": "2027-01-31",
+      "periodo_residencia": "Proyecto de movilidad con socio en otro país Creative Europe; cortes mensuales 31 ene, 28 feb, 31 mar y 30 abr 2027",
+      "dotacion": "85 €/día de implementación + viaje 400 € (<5.000 km) u 800 € (≥5.000 km), top-ups green/familia/visa y accesibilidad 30 €/día",
+      "fee_postulacion": "",
+      "elegibilidad": "Artistas y profesionales culturales +18 con residencia legal en país Creative Europe, incl. artes visuales; individual o grupo de hasta 5",
+      "requisitos": "Postulación en inglés con ID, prueba de residencia, CV, portfolio y carta de invitación del socio internacional",
+      "link_call": "https://culture.ec.europa.eu/culture-moves-europe/call-for-individual-mobility",
+      "donde_postular": "Goethe-Application Portal (registro como individual), enlazado desde la página oficial de la call",
+      "fuente": {
+        "nombre": "Culture Moves Europe — Comisión Europea",
+        "url": "https://culture.ec.europa.eu/culture-moves-europe/call-for-individual-mobility"
+      },
+      "estado": "vigente",
+      "fecha_detectada": "2026-12-13",
+      "ultima_verificacion": "2026-12-15",
+      "notas": "Deadline rodante mensual; próximo corte 2027-01-31. Reconfirmada en la web oficial el 2026-12-15 (85 €/día + viaje 400/800 €, socio internacional obligatorio)."
+    },
+    {
+      "id": "nart-narva-artistic-research-fellowship-2027",
+      "titulo": "Narva Art Residency (NART) + Tallinn University · Artistic Research Fellowship 2027",
+      "organizacion": "Narva Art Residency / Tallinn University",
+      "ciudad": "Narva",
+      "pais": "Estonia",
+      "disciplina": [
+        "arte",
+        "arte_digital"
+      ],
+      "tipo": "Residencia de investigación artística",
+      "deadline": "2026-12-28T23:59:00+02:00",
+      "periodo_residencia": "1 mayo a 30 junio 2027, proyecto participativo site-specific",
+      "dotacion": "Grant 1.500 € + producción hasta 1.000 € + viaje hasta 500 € + alojamiento y espacio de trabajo gratis",
+      "fee_postulacion": "",
+      "elegibilidad": "Artistas de todos los campos y países, práctica interactiva/social/comunitaria; postulación en inglés",
+      "requisitos": "Formulario online con link a portfolio PDF + web y CV máx. 4 págs.",
+      "link_call": "https://www.nart.ee/en/open-call-tallinn-university-artistic-research-fellowship-at-nart/",
+      "donde_postular": "Formulario online enlazado como «HERE» en la página oficial de la call (no por email)",
+      "fuente": {
+        "nombre": "Narva Art Residency (vía On the Move, verificada en el convocante)",
+        "url": "https://www.nart.ee/en/open-call-tallinn-university-artistic-research-fellowship-at-nart/"
+      },
+      "estado": "por_cerrar",
+      "fecha_detectada": "2026-12-13",
+      "ultima_verificacion": "2026-12-15",
+      "notas": "POR CERRAR: 2026-12-28 23:59 hora de Estonia (quedan 13 días). Reconfirmada el 2026-12-15 en la web oficial de NART: grant 1.500 € + producción hasta 1.000 € + viaje hasta 500 € + alojamiento y espacio gratis; mayo-junio 2027, proyecto participativo site-specific."
+    },
+    {
+      "id": "macba-residencias-investigacion-permanente",
+      "titulo": "MACBA · Residencias de investigación del Centro de Estudios y Documentación",
+      "organizacion": "MACBA",
+      "ciudad": "Barcelona",
+      "pais": "España",
+      "disciplina": [
+        "arte",
+        "estudio"
+      ],
+      "tipo": "Residencia de investigación permanente/rodante",
+      "deadline": null,
+      "periodo_residencia": "Individual 1-3 meses (excepcionalmente hasta 6); grupo máximo 10 meses",
+      "dotacion": "No indicada en la página oficial; incluye espacio de estudio, acceso a Biblioteca y Archivo, apoyo del personal y carnet de Amigos del MACBA",
+      "fee_postulacion": "",
+      "elegibilidad": "Artistas, investigadores y especialistas en prácticas artísticas contemporáneas; grupos con proyecto de investigación",
+      "requisitos": "Carta con fechas propuestas, descripción del proyecto máx. 3.000 caracteres y CV; respuesta en máximo 90 días",
+      "link_call": "https://www.macba.cat/es/residencias-de-investigacion/",
+      "donde_postular": "Enviar documentación a psi@macba.cat",
+      "fuente": {
+        "nombre": "MACBA oficial",
+        "url": "https://www.macba.cat/es/residencias-de-investigacion/"
+      },
+      "estado": "vigente",
+      "fecha_detectada": "2026-12-13",
+      "ultima_verificacion": "2026-12-15",
+      "notas": "Sin deadline fijo publicado; reconfirmada el 2026-12-15. No es residencia de producción con taller; postulación a psi@macba.cat, respuesta en máximo 90 días."
+    },
+    {
+      "id": "sac-international-curatorial-residency-2027",
+      "titulo": "SAC International Curatorial Residency Program 2027",
+      "organizacion": "Sant Andreu Contemporani / Fabra i Coats",
+      "ciudad": "Barcelona",
+      "pais": "España",
+      "disciplina": [
+        "comisariado"
+      ],
+      "tipo": "Residencia curatorial internacional (no es call para artistas)",
+      "deadline": "2027-01-31T23:59:00+01:00",
+      "periodo_residencia": "Espacio de trabajo en Fabra i Coats en abril de 2027 y proyecto expositivo posterior en 2027",
+      "dotacion": "2.000 € honorarios + 2.000 € gestión/producción + alojamiento + 700 € desplazamiento y dietas",
+      "fee_postulacion": "",
+      "elegibilidad": "Comisarios internacionales (Europa, Mediterráneo y norte de África), castellano o catalán indispensable, con espacio anfitrión y acuerdo de acogida",
+      "requisitos": "Formulario web con statement, carta de motivación, CV/dossier curatorial y acuerdo del espacio anfitrión",
+      "link_call": "https://santandreucontemporani.org/es/convocatorias/sac-international-curatorial-residency-program-es/",
+      "donde_postular": "Formulario en santandreucontemporani.org, enlazado desde la página de la convocatoria",
+      "fuente": {
+        "nombre": "Sant Andreu Contemporani oficial",
+        "url": "https://santandreucontemporani.org/es/convocatorias/sac-international-curatorial-residency-program-es/"
+      },
+      "estado": "vigente",
+      "fecha_detectada": "2026-12-13",
+      "ultima_verificacion": "2026-12-15",
+      "notas": "Call curatorial (no para artistas), separada de las de artista. Página oficial revisada el 2026-12-15 sin cambios visibles; deadline registrado 2027-01-31 23:59."
+    },
+    {
+      "id": "fundacio-joan-miro-lluerna-2027",
+      "titulo": "Lluerna 2027 · Fuera de orden (Fundació Joan Miró)",
+      "organizacion": "Fundació Joan Miró",
+      "ciudad": "Barcelona",
+      "pais": "España",
+      "disciplina": [
+        "arte",
+        "arte_digital"
+      ],
+      "tipo": "Residencia breve con mentorías y presentación pública",
+      "deadline": "2026-12-21T21:59:00+01:00",
+      "periodo_residencia": "Indicado externamente: 5 a 11 abril 2027, 8 artistas emergentes",
+      "dotacion": "Indicada externamente: 600 € por participante",
+      "fee_postulacion": "",
+      "elegibilidad": "Indicada externamente: artistas emergentes con línea de investigación ya iniciada",
+      "requisitos": "Indicado externamente: formulario de inscripción y dossier PDF único con trayectoria, trabajos y propuesta; consultas lluerna@fmirobcn.org",
+      "link_call": "https://www.fmirobcn.org/en/activities/lluerna/",
+      "donde_postular": "Por confirmar en la web oficial de la Fundació Joan Miró antes de postular",
+      "fuente": {
+        "nombre": "Fundació Joan Miró (programa Lluerna); datos 2027 vía UB/agregadores",
+        "url": "https://www.fmirobcn.org/en/activities/lluerna/"
+      },
+      "estado": "pendiente_verificar",
+      "fecha_detectada": "2026-12-13",
+      "ultima_verificacion": "2026-12-15",
+      "notas": "PENDIENTE DE VERIFICAR (quedan 6 días para el cierre indicado): UB/agregadores indican 2026-12-21 21:59, 8 artistas emergentes, 5-11 abril 2027, 600 €, pero el 2026-12-15 el enlace oficial «Submit your project» sigue llevando a las bases de Lluerna 2026 (BASES-09-26). Confirmar bases/formulario 2027 en fmirobcn.org o escribiendo a lluerna@fmirobcn.org antes de postular; perfil muy emergente, encaje dudoso para HARTO mid-career."
+    },
+    {
+      "id": "air-insilo-2027",
+      "titulo": "AIR InSILo 2027 · when the hourless seeps",
+      "organizacion": "AIR InSILo",
+      "ciudad": "Hollabrunn",
+      "pais": "Austria",
+      "disciplina": [
+        "arte",
+        "arte_digital"
+      ],
+      "tipo": "Residencia de artista, 7 semanas (2 etapas)",
+      "deadline": "2026-12-30T23:00:00+01:00",
+      "periodo_residencia": "7 semanas, slots abril-mayo o junio-julio 2027",
+      "dotacion": "Honorarium hasta 2.450 € + materiales hasta 400 € + viaje hasta 400 € + transporte hasta 175 € + alojamiento/espacio y mentorías (según On the Move/TransArtists; confirmar en bases Stage 2)",
+      "fee_postulacion": "Stage 1 gratis; Stage 2 (solo invitados) fee solidario 7 € según agregadores",
+      "elegibilidad": "Artistas de todos los medios; no estudiantes de grado/máster en curso (salvo PhD); postulación anónima posible",
+      "requisitos": "Stage 1: email, link a portfolio (anónimo si se quiere) y carta de motivación de máx. 3 frases. Stage 2 solo por invitación",
+      "link_call": "https://in-silo.com/open_call_2027_stage_1",
+      "donde_postular": "Formulario Stage 1 en la página oficial: https://in-silo.com/open_call_2027_stage_1",
+      "fuente": {
+        "nombre": "On the Move / TransArtists, verificada en in-silo.com",
+        "url": "https://in-silo.com/opencalls"
+      },
+      "estado": "vigente",
+      "fecha_detectada": "2026-12-14",
+      "ultima_verificacion": "2026-12-15",
+      "notas": "Stage 1 hasta el 2026-12-30 (quedan 15 días; pasa a por_cerrar el 2026-12-16). Reconfirmada el 2026-12-15 en in-silo.com: email + link a portfolio (anónimo posible) + carta de motivación de máx. 3 frases. Tema tiempo/decadencia/desaparición del yo, encaja con HARTO."
+    },
+    {
+      "id": "ligeti-center-residency-2027",
+      "titulo": "ligeti zentrum · Artists and Scientists in Residence 2027 «Where Sound Shapes Space»",
+      "organizacion": "ligeti zentrum (HfMT Hamburg)",
+      "ciudad": "Hamburgo",
+      "pais": "Alemania",
+      "disciplina": [
+        "arte",
+        "arte_digital",
+        "arte_sonoro"
+      ],
+      "tipo": "Residencia arte-ciencia, 3 meses, 1 plaza individual",
+      "deadline": "2027-01-10T23:59:00+01:00",
+      "periodo_residencia": "Principios de abril a finales de junio de 2027, vinculada a uno de 4 proyectos del centro (Healing Soundscapes, Snappi, Sound Sculptures, Live 3D-Audio Effects)",
+      "dotacion": "1.200 € netos/mes + alojamiento en Hamburgo + espacio de trabajo en Harburg + acceso al Production Lab, apoyo técnico y documentación profesional",
+      "fee_postulacion": "",
+      "elegibilidad": "Artistas y científicos individuales (compositores/artistas sonoros en Healing Soundscapes); postulación en alemán o inglés",
+      "requisitos": "Formulario online oficial: propuesta de proyecto, portfolio, carta de motivación y descripción de la colaboración con el equipo del proyecto elegido; también propuesta de workshop. Resultados a más tardar el 2027-01-31",
+      "link_call": "https://ligeti-zentrum.de/residency-2027",
+      "donde_postular": "Formulario online enlazado desde la página oficial de la call: https://ligeti-zentrum.de/residency-2027",
+      "fuente": {
+        "nombre": "On the Move, verificada en ligeti-zentrum.de y HfMT Hamburg",
+        "url": "https://www.hfmt-hamburg.de/en/hochschule/aktuelles/newsroom/article/residency-2027-jetzt-bewerben-1000"
+      },
+      "estado": "vigente",
+      "fecha_detectada": "2026-12-15",
+      "ultima_verificacion": "2026-12-15",
+      "notas": "NUEVA el 2026-12-15. Encaje parcial: instalación sonora generativa/espacial (Healing Soundscapes usa música generativa); exige anclarse a uno de los 4 proyectos del centro."
+    },
+    {
+      "id": "oasis-in-the-park-2027",
+      "titulo": "OASis In the Park 2027 · Photography and Moving Image (tercera call)",
+      "organizacion": "Fondazione Campania Welfare (FCW)",
+      "ciudad": "Nápoles (Parco San Laise, Bagnoli)",
+      "pais": "Italia",
+      "disciplina": [
+        "arte",
+        "fotografia",
+        "video",
+        "arte_digital"
+      ],
+      "tipo": "Residencia de fotografía/imagen en movimiento, 10-15 días",
+      "deadline": "2026-12-23",
+      "periodo_residencia": "10-15 días en 2027, fechas a acordar con los seleccionados; obra presentada en el festival 2027 de Parco San Laise",
+      "dotacion": "Fee de artista 1.300 € + reembolso de viaje y materiales (según On the Move/agregadores)",
+      "fee_postulacion": "Sin fee indicado",
+      "elegibilidad": "6 artistas internacionales ciudadanos o residentes en la UE + 2 locales de Campania; fotógrafos, cineastas, documentalistas y videoartistas, interés en trabajo participativo con niños",
+      "requisitos": "Según agregadores: CV máx. 2 págs., portfolio con links y propuesta máx. 2 págs. por email a fcw.oasis@gmail.com con asunto «OASis In the Park – Third Call»",
+      "link_call": "https://www.on-the-move.org/news/oasis-park-2027-photography-and-moving-image-italy",
+      "donde_postular": "Por confirmar en la web oficial del convocante; agregadores indican email fcw.oasis@gmail.com",
+      "fuente": {
+        "nombre": "On the Move (sin página oficial localizada)",
+        "url": "https://www.on-the-move.org/news/oasis-park-2027-photography-and-moving-image-italy"
+      },
+      "estado": "pendiente_verificar",
+      "fecha_detectada": "2026-12-15",
+      "ultima_verificacion": "2026-12-15",
+      "notas": "NUEVA el 2026-12-15, PENDIENTE DE VERIFICAR: On the Move indica deadline 2026-12-24 y otros agregadores el 2026-12-23; no se localizó la página oficial de la tercera call (theoasisproject.eu sin resultados). Confirmar deadline exacto y vía de postulación con FCW antes de postular. Tema: seguridad vial/derechos humanos en antigua base OTAN."
+    },
+    {
+      "id": "ren-air-2027",
+      "titulo": "ren AiR 2027 · Digital Artist Residency «Worth the Wait»",
+      "organizacion": "ren",
+      "ciudad": "Online (desde donde resida el artista)",
+      "pais": "Global",
+      "disciplina": [
+        "arte",
+        "arte_digital",
+        "fotografia",
+        "video"
+      ],
+      "tipo": "Residencia digital online con grant",
+      "deadline": "2026-12-31T23:59:00-05:00",
+      "periodo_residencia": "Proyecto a desarrollar compartiendo el proceso en ren; ganadores anunciados el 2027-01-25",
+      "dotacion": "4 grants de hasta 5.000 USD (1 por categoría, jurado) + 8 premios de 2.000 USD elegidos por la comunidad; sujetos a impuestos",
+      "fee_postulacion": "Gratis",
+      "elegibilidad": "Artistas +18 en cualquier país (salvo prohibición legal/sanciones); sin requisito de nacionalidad/residencia; postulación en inglés; 1 candidatura por persona",
+      "requisitos": "Descargar la app ren (código RENAIR), publicar un post etiquetando @ren y completar el formulario en ren.global/air/apply con enlace al post y respuestas breves. Categorías: sculpture/design/craft, painting/illustration, movement/performance, photography/film",
+      "link_call": "https://www.ren.global/air",
+      "donde_postular": "https://www.ren.global/air/apply (tras publicar en la app ren)",
+      "fuente": {
+        "nombre": "On the Move, verificada en ren.global/air y bases oficiales",
+        "url": "https://www.ren.global/air"
+      },
+      "estado": "vigente",
+      "fecha_detectada": "2026-12-15",
+      "ultima_verificacion": "2026-12-15",
+      "notas": "NUEVA el 2026-12-15, verificada en la web oficial. OJO encaje: las bases dicen que no se aceptan muestras hechas total o parcialmente con IA generativa, lo que choca con el núcleo generativo/IA de HARTO; valorar solo con obra no generativa (p. ej. fotografía/film)."
+    }
+  ],
+  "descripcion": "Open calls detectadas por el seeker. Cada registro viene de una fuente verificable (link_call + fuente); no inventar calls.",
+  "plantilla_call": {
+    "ciudad": "",
+    "deadline": null,
+    "disciplina": [],
+    "donde_postular": "",
+    "dotacion": "",
+    "elegibilidad": "",
+    "estado": "nueva | vigente | por_cerrar | urgente | pendiente_verificar | cerrada | postulada | descartada",
+    "fecha_detectada": null,
+    "fee_postulacion": "",
+    "fuente": {
+      "nombre": "",
+      "url": ""
+    },
+    "id": "",
+    "link_call": "",
+    "notas": "",
+    "organizacion": "",
+    "pais": "",
+    "periodo_residencia": "",
+    "requisitos": "",
+    "tipo": "",
+    "titulo": "",
+    "ultima_verificacion": null
+  }
+}

@@ -1,0 +1,729 @@
+{
+  "descripcion": "Fuentes a vigilar por el seeker. Cada fuente se añade solo tras verificar su URL abriéndola.",
+  "fuentes": [
+    {
+      "nombre": "ARCHAIVE — International Open Call for Artists 2026/27",
+      "url": "https://archaive.eu/news/international-open-call-for-artists/#overview",
+      "tipo": "institucion",
+      "alcance": "europa",
+      "disciplinas": [
+        "arte",
+        "arte_digital"
+      ],
+      "frecuencia_revision": "diaria",
+      "activa": true,
+      "ultima_revision": "2026-12-15",
+      "estado": "ok",
+      "origen": "link",
+      "notas": "Primera fuente pasada por Sergio por WhatsApp el 2026-12-13. Consorcio de 5 socios europeos; deadline de la call 2026-12-14 23:55 CET. Call 2026/27 cerrada el 2026-12-14 23:55 CET; resultados hasta 2027-02-26. Revisión 2026-12-15 sin nueva call."
+    },
+    {
+      "nombre": "Hangar — Centre de producció i recerca d'arts visuals (Barcelona)",
+      "url": "https://hangar.org/es/",
+      "tipo": "institucion",
+      "alcance": "barcelona",
+      "disciplinas": [
+        "arte",
+        "estudio",
+        "arte_digital"
+      ],
+      "frecuencia_revision": "diaria",
+      "activa": true,
+      "ultima_revision": "2026-12-15",
+      "estado": "falla",
+      "origen": "link",
+      "notas": "Segunda fuente pasada por Sergio por WhatsApp el 2026-12-13. Vigilar convocatorias de residencias y becas Barcelona Crea vinculadas a Hangar: al 2026-12-13 no hay edición Barcelona Crea abierta en hangar.org (la de 2026 cerró el 2026-03-15); seguir vigilando por si abre la de 2027. Revisión 2026-12-14: copia obsoleta en hangar.org, verificación incompleta; sin evidencia de Barcelona Crea 2027. Sesión informativa residencia programa 2026-12-15 12:00. Home con copia obsoleta (jul 2025) y página de la call con crawl de hace 22 días en la revisión 2026-12-15; plazo 2027-01-24 reconfirmado en esa copia. Sesión informativa residencia programa HOY 2026-12-15 12:00 y 2027-01-11 15:30 (jitsi.hangar.org/residenciaprograma). Sin Barcelona Crea 2027 abierta."
+    },
+    {
+      "nombre": "PAAC — Plataforma Assembleària d'Artistes de Catalunya (beques, premis i residències)",
+      "url": "https://paac.cat/c/recursos/convocatories-obertes/beques-residencies-i-premis/",
+      "tipo": "agregador",
+      "alcance": "cataluna",
+      "disciplinas": [
+        "arte",
+        "estudio",
+        "arte_digital"
+      ],
+      "frecuencia_revision": "diaria",
+      "activa": true,
+      "ultima_revision": "2026-12-15",
+      "estado": "cambio_estructura",
+      "origen": "archivo_sergio",
+      "notas": "Citada en el PDF que pasó Sergio el 2026-12-13 (Presentació sessió 2 · Estratègies d'internacionalització, arte digital, Institut Ramon Llull). Sección de convocatorias abiertas: beques, premis i residències. Revisión 2026-12-14: la página solo devolvió el menú, sin listado de convocatorias. Revisión 2026-12-15: la página solo devuelve el menú, sin listado de convocatorias (igual que el 2026-12-14)."
+    },
+    {
+      "nombre": "TransArtists — residencias y open calls internacionales",
+      "url": "https://www.transartists.org/",
+      "tipo": "agregador",
+      "alcance": "global",
+      "disciplinas": [
+        "arte",
+        "estudio",
+        "arte_digital"
+      ],
+      "frecuencia_revision": "diaria",
+      "activa": true,
+      "ultima_revision": "2026-12-15",
+      "estado": "ok",
+      "origen": "archivo_sergio",
+      "notas": "Citada en el PDF que pasó Sergio el 2026-12-13 (Institut Ramon Llull). Filtrar por Europa/Barcelona y arte/arte digital; verificar cada call en la web oficial del convocante antes de cargarla como vigente. Revisión 2026-12-15: InSILo Stage 1 hasta 2026-12-30; EHIN ya cerró el 2026-12-04 (descartada por vencida). Sin otra call nueva para el perfil."
+    },
+    {
+      "nombre": "Ministerio de Cultura de España — Becas, ayudas y subvenciones",
+      "url": "https://www.cultura.gob.es/servicios-a-la-ciudadania/catalogo/becas-ayudas-y-subvenciones.html",
+      "tipo": "administracion_publica",
+      "alcance": "espana",
+      "disciplinas": [
+        "arte",
+        "estudio",
+        "arte_digital"
+      ],
+      "frecuencia_revision": "diaria",
+      "activa": true,
+      "ultima_revision": "2026-12-15",
+      "estado": "falla",
+      "origen": "investigacion",
+      "notas": "Catálogo oficial. Clave: ayudas a producción/investigación en arte contemporáneo (anual, primavera; 2026 hasta 30.000 € línea A / 15.000 € línea B, residencia fiscal en España y RETA) y residencias Tabacalera (sin nueva edición verificada al 2026-12-13). Revisión 2026-12-14: catálogo sin listado; novedad BOE ayudas promoción arte contemporáneo 2027 para GALERÍAS (no artistas, descartada). Revisión 2026-12-15: catálogo sin listado extraíble (copia del 2026-12-13). Sin novedad verificable para artistas."
+    },
+    {
+      "nombre": "Departament de Cultura de la Generalitat / OSIC — Convocatòries d'arts visuals",
+      "url": "https://cultura.gencat.cat/ca/departament/estructura_i_adreces/organismes/dgpcc/subdireccio_general_de_promocio_cultural/",
+      "tipo": "administracion_publica",
+      "alcance": "cataluna",
+      "disciplinas": [
+        "arte",
+        "estudio",
+        "arte_digital"
+      ],
+      "frecuencia_revision": "diaria",
+      "activa": true,
+      "ultima_revision": "2026-12-15",
+      "estado": "ok",
+      "origen": "investigacion",
+      "notas": "Listado oficial con plazos. Clave: Beques FAR CLT019 (2026: 150 x 8.000 €, cerrada), formació/perfeccionament CLT017 (18 x 7.000 €, cerrada), CLT509 arts visuals entidades (cerrada). Trámites con certificado digital. Revisión 2026-12-15: FAR CLT019, CLT017 y CLT509 cerradas; sin call abierta para artista individual."
+    },
+    {
+      "nombre": "Ajuntament de Barcelona / ICUB — Beques Barcelona Crea (Fàbriques de Creació)",
+      "url": "https://ajuntament.barcelona.cat/fabriquescreacio/ca/beques-ajuts/beques-barcelona-crea-fabriques-de-creacio",
+      "tipo": "administracion_publica",
+      "alcance": "barcelona",
+      "disciplinas": [
+        "arte",
+        "estudio",
+        "arte_digital"
+      ],
+      "frecuencia_revision": "diaria",
+      "activa": true,
+      "ultima_revision": "2026-12-15",
+      "estado": "ok",
+      "origen": "investigacion",
+      "notas": "Mín. 32 becas de 6.000 € entre 11 centros, cada centro con bases propias. Barcelona Crea general 2026: 100 x 6.000 €, cerrada en marzo. Vigilar también residències Fàbriques. Revisión 2026-12-15: página Barcelona Crea Fàbriques sin edición 2027 abierta; Hangar 2 becas (investigación y Lab soft/hardware) en la descripción general."
+    },
+    {
+      "nombre": "Institut Ramon Llull — Residències internacionals i programació arts visuals",
+      "url": "https://www.llull.cat/espanyol/subvencions/residencies_internacionals.cfm",
+      "tipo": "administracion_publica",
+      "alcance": "europa",
+      "disciplinas": [
+        "arte",
+        "arte_digital"
+      ],
+      "frecuencia_revision": "diaria",
+      "activa": true,
+      "ultima_revision": "2026-12-15",
+      "estado": "ok",
+      "origen": "investigacion",
+      "notas": "Residencias internacionales fuera de España: beneficiarios = entidades anfitrionas, no el artista; 2.000-15.000 €. Edición 2026 cerrada. También programación internacional arts visuals. Revisión 2026-12-15: edición 2026 cerrada (plazo feb-mar 2026, beneficiarios entidades anfitrionas)."
+    },
+    {
+      "nombre": "AECID — Becas residencias Real Academia de España en Roma",
+      "url": "https://www.aecid.es/becas-para-residencias-en-la-real-academia-de-espana-en-roma",
+      "tipo": "administracion_publica",
+      "alcance": "europa",
+      "disciplinas": [
+        "arte",
+        "estudio",
+        "arte_digital"
+      ],
+      "frecuencia_revision": "diaria",
+      "activa": true,
+      "ultima_revision": "2026-12-15",
+      "estado": "ok",
+      "origen": "investigacion",
+      "notas": "Residencia anual en Roma 4-9 meses, artes visuales y tecnologías experimentales; mensualidad + alojamiento + producción hasta 20.000 €. Plazo corto (10 días hábiles desde BOE, mayo-junio); 2026/27 cerrada. Revisión 2026-12-15: RAER 2026/27 plazo cerrado (cerró 2026-06-03)."
+    },
+    {
+      "nombre": "Diputació de Barcelona — Subvencions de Cultura",
+      "url": "https://www.diba.cat/ca/web/cultura/subvencions",
+      "tipo": "administracion_publica",
+      "alcance": "barcelona",
+      "disciplinas": [
+        "arte"
+      ],
+      "frecuencia_revision": "semanal",
+      "activa": true,
+      "ultima_revision": "2026-12-13",
+      "estado": "ok",
+      "origen": "investigacion",
+      "notas": "Vigilancia secundaria: subvenciona entidades/festivales de la demarcación excluyendo Barcelona ciudad; baja relevancia para artista individual."
+    },
+    {
+      "nombre": "MACBA — Residencias de investigación (Centro de Estudios y Documentación)",
+      "url": "https://www.macba.cat/es/residencias-de-investigacion/",
+      "tipo": "museo_centro",
+      "alcance": "barcelona",
+      "disciplinas": [
+        "arte",
+        "estudio"
+      ],
+      "frecuencia_revision": "diaria",
+      "activa": true,
+      "ultima_revision": "2026-12-15",
+      "estado": "ok",
+      "origen": "investigacion",
+      "notas": "Permanente/rodante, 1-3 meses individual; postulación a psi@macba.cat. Sin dotación indicada; no es producción con taller. Revisión 2026-12-15: residencia de investigación permanente sin cambios, psi@macba.cat."
+    },
+    {
+      "nombre": "CCCB — Centre de Cultura Contemporània de Barcelona",
+      "url": "https://www.cccb.org/es",
+      "tipo": "museo_centro",
+      "alcance": "barcelona",
+      "disciplinas": [
+        "arte",
+        "arte_digital"
+      ],
+      "frecuencia_revision": "diaria",
+      "activa": true,
+      "ultima_revision": "2026-12-15",
+      "estado": "ok",
+      "origen": "investigacion",
+      "notas": "GRAPA con Hangar (anual aprox.), Resident CCCB y calls puntuales arte-ciencia-tecnología. Sin call abierta verificada al 2026-12-13. Revisión 2026-12-15: convocatorias abiertas Bivac 2027 (festival de pensamiento) y Anfitriones (educativo); ninguna residencia de artista para el perfil."
+    },
+    {
+      "nombre": "Fundació Joan Miró — Lluerna / Espai 13",
+      "url": "https://www.fmirobcn.org/en/activities/lluerna/",
+      "tipo": "museo_centro",
+      "alcance": "barcelona",
+      "disciplinas": [
+        "arte",
+        "arte_digital"
+      ],
+      "frecuencia_revision": "diaria",
+      "activa": true,
+      "ultima_revision": "2026-12-15",
+      "estado": "ok",
+      "origen": "investigacion",
+      "notas": "Lluerna: artistas muy emergentes, mentorías y presentación pública, anual. Edición 2027 indicada externamente hasta 2026-12-21, pendiente de confirmar en la web oficial. Revisión 2026-12-15: «Submit your project» sigue enlazando a bases Lluerna 2026; Lluerna 2027 sigue pendiente_verificar (cierre indicado 2026-12-21)."
+    },
+    {
+      "nombre": "Centre d'Arts Santa Mònica — Les Mòniques",
+      "url": "https://www.santamonica.cat/ca/el-santa-monica/actualitat",
+      "tipo": "museo_centro",
+      "alcance": "cataluna",
+      "disciplinas": [
+        "arte",
+        "arte_digital"
+      ],
+      "frecuencia_revision": "diaria",
+      "activa": true,
+      "ultima_revision": "2026-12-15",
+      "estado": "ok",
+      "origen": "investigacion",
+      "notas": "Becas de mediación artística en residencia, anual: 2026/27 fueron 21 x 9.200 €/11 meses, domiciliados en Cataluña; cerrada, vigilar próxima edición a comienzos de 2027. Revisión 2026-12-15: sin nueva call; Les Mòniques 2026/27 ya presentadas, vigilar edición 2027/28 a comienzos de 2027."
+    },
+    {
+      "nombre": "Fàbriques de Creació de Barcelona — Residències",
+      "url": "https://ajuntament.barcelona.cat/fabriquescreacio/ca/residencies",
+      "tipo": "museo_centro",
+      "alcance": "barcelona",
+      "disciplinas": [
+        "arte",
+        "estudio",
+        "arte_digital"
+      ],
+      "frecuencia_revision": "diaria",
+      "activa": true,
+      "ultima_revision": "2026-12-15",
+      "estado": "ok",
+      "origen": "investigacion",
+      "notas": "Red municipal (Fabra i Coats, La Escocesa, Hangar, Graner...), calls por equipamiento, muchas en otoño. Página dinámica: revisar listado/filtros en cada chequeo. Revisión 2026-12-14: buscador sin resultados en el texto recuperado. Revisión 2026-12-15: buscador sin resultados en el texto recuperado; Hangar programa 2027-28 sigue siendo la call abierta de la red."
+    },
+    {
+      "nombre": "Centre d'Art La Capella — Barcelona Producció",
+      "url": "https://www.lacapella.barcelona/en/barcelona-produccio",
+      "tipo": "museo_centro",
+      "alcance": "barcelona",
+      "disciplinas": [
+        "arte",
+        "arte_digital"
+      ],
+      "frecuencia_revision": "diaria",
+      "activa": true,
+      "ultima_revision": "2026-12-15",
+      "estado": "ok",
+      "origen": "investigacion",
+      "notas": "Ayudas anuales de producción/exposición/investigación/performance, 17 proyectos; vínculo con Barcelona. Sin edición 2027 abierta al 2026-12-13. Revisión 2026-12-15: sin edición 2027 de Barcelona Producció abierta."
+    },
+    {
+      "nombre": "Bòlit, Centre d'Art Contemporani de Girona",
+      "url": "https://web.girona.cat/bolit/noticies",
+      "tipo": "museo_centro",
+      "alcance": "cataluna",
+      "disciplinas": [
+        "arte"
+      ],
+      "frecuencia_revision": "semanal",
+      "activa": true,
+      "ultima_revision": "2026-12-13",
+      "estado": "ok",
+      "origen": "investigacion",
+      "notas": "Residencias y concursos territoriales; sin call de artista abierta verificada al 2026-12-13."
+    },
+    {
+      "nombre": "Centre d'Art La Panera, Lleida",
+      "url": "https://www.lapanera.cat/es/programacion/actividades",
+      "tipo": "museo_centro",
+      "alcance": "cataluna",
+      "disciplinas": [
+        "arte",
+        "estudio"
+      ],
+      "frecuencia_revision": "semanal",
+      "activa": true,
+      "ultima_revision": "2026-12-13",
+      "estado": "ok",
+      "origen": "investigacion",
+      "notas": "Beca Art Situat de investigación/residencia/producción, anual aprox. primavera (2026: 8.000 €, cerrada)."
+    },
+    {
+      "nombre": "Sant Andreu Contemporani (SAC)",
+      "url": "https://santandreucontemporani.org/es/convocatorias/sac-international-curatorial-residency-program-es/",
+      "tipo": "museo_centro",
+      "alcance": "barcelona",
+      "disciplinas": [
+        "arte"
+      ],
+      "frecuencia_revision": "diaria",
+      "activa": true,
+      "ultima_revision": "2026-12-15",
+      "estado": "ok",
+      "origen": "investigacion",
+      "notas": "Miquel Casablancas (anual, <36 años residentes en España), SAC-FiC con Fabra i Coats (otoño) y residencia curatorial internacional. Revisión 2026-12-15: residencia curatorial internacional sin cambios visibles (deadline registrado 2027-01-31)."
+    },
+    {
+      "nombre": "La Escocesa — Centre de residències artístiques",
+      "url": "https://www.laescocesa.org/en/Open%20Calls/Past",
+      "tipo": "museo_centro",
+      "alcance": "barcelona",
+      "disciplinas": [
+        "arte",
+        "estudio"
+      ],
+      "frecuencia_revision": "diaria",
+      "activa": true,
+      "ultima_revision": "2026-12-15",
+      "estado": "ok",
+      "origen": "investigacion",
+      "notas": "Residencias con taller e investigación, call anual a finales de año para residentes en Barcelona. Revisar también home/noticias en cada chequeo. Revisión 2026-12-15: solo calls pasadas (2026); sin call 2027 abierta."
+    },
+    {
+      "nombre": "Museu Tàpies — residencias de investigación artística",
+      "url": "https://museutapies.org/es/programa-public/cuerpo-de-archivo/",
+      "tipo": "museo_centro",
+      "alcance": "barcelona",
+      "disciplinas": [
+        "arte",
+        "estudio"
+      ],
+      "frecuencia_revision": "semanal",
+      "activa": true,
+      "ultima_revision": "2026-12-13",
+      "estado": "ok",
+      "origen": "investigacion",
+      "notas": "Residencias puntuales ligadas a exposiciones (Cos d'arxiu 2026 cerrada)."
+    },
+    {
+      "nombre": "Fundación ”la Caixa” — Apoyo a la Creación. Producción",
+      "url": "https://fundacionlacaixa.org/es/apoyo-creacion-produccion",
+      "tipo": "fundacion_privada",
+      "alcance": "espana",
+      "disciplinas": [
+        "arte",
+        "arte_digital"
+      ],
+      "frecuencia_revision": "diaria",
+      "activa": true,
+      "ultima_revision": "2026-12-15",
+      "estado": "ok",
+      "origen": "investigacion",
+      "notas": "Bienal de producción de obra contemporánea ES/PT; edición 2026 cerrada 2026-05-20. Postulación en convocatorias.fundacionlacaixa.org. Becas de Posgrado en el Extranjero abiertas hasta 2027-01-21 (estudio). Revisión 2026-12-15: ganadores Apoyo a la Creación 2026 publicados; sin nueva edición abierta."
+    },
+    {
+      "nombre": "Fundación BBVA — Becas Leonardo",
+      "url": "https://www.redleonardo.es/informacion-bases-becas-red-leonardo/",
+      "tipo": "fundacion_privada",
+      "alcance": "espana",
+      "disciplinas": [
+        "arte",
+        "arte_digital"
+      ],
+      "frecuencia_revision": "diaria",
+      "activa": true,
+      "ultima_revision": "2026-12-15",
+      "estado": "ok",
+      "origen": "investigacion",
+      "notas": "Anual, incluye Artes Plásticas, 30-45 años, hasta 50.000 €, proyecto 12-18 meses; edición 2026 cerró 2026-03-20. Revisión 2026-12-15: bases Leonardo 2026 (plazo cerrado 2026-03-20); sin edición 2027."
+    },
+    {
+      "nombre": "Fundación Botín — Becas de Arte",
+      "url": "https://fundacionbotin.org/becas-convocatorias/becas-de-artes-plasticas/",
+      "tipo": "fundacion_privada",
+      "alcance": "global",
+      "disciplinas": [
+        "arte"
+      ],
+      "frecuencia_revision": "diaria",
+      "activa": true,
+      "ultima_revision": "2026-12-15",
+      "estado": "ok",
+      "origen": "investigacion",
+      "notas": "Anual e internacional, 6 becas x 23.000 €/9 meses; edición 2026/27 cerró 2026-05-08. Revisión 2026-12-15: fallo Becas de Arte 2026/27 publicado; sin nueva edición abierta."
+    },
+    {
+      "nombre": "Fundación Banco Santander — Cultura / Faro Santander",
+      "url": "https://www.fundacionbancosantander.com/es/cultura",
+      "tipo": "fundacion_privada",
+      "alcance": "espana",
+      "disciplinas": [
+        "arte"
+      ],
+      "frecuencia_revision": "semanal",
+      "activa": true,
+      "ultima_revision": "2026-12-13",
+      "estado": "ok",
+      "origen": "investigacion",
+      "notas": "Ayudas a la Creación Faro Santander (II ed. cerrada 2026-11-09, solo Cantabria, 4 x 10.000 €); Investiga Colección."
+    },
+    {
+      "nombre": "Fundación Banco Sabadell — Convocatoria de Proyectos",
+      "url": "https://www.fundacionbancosabadell.com/wp-content/uploads/BASES-CONVO-2027-ES.pdf",
+      "tipo": "fundacion_privada",
+      "alcance": "espana",
+      "disciplinas": [
+        "arte"
+      ],
+      "frecuencia_revision": "semanal",
+      "activa": true,
+      "ultima_revision": "2026-12-13",
+      "estado": "ok",
+      "origen": "investigacion",
+      "notas": "Anual, solo entidades sin ánimo de lucro; edición 2027 cerrada 2026-09-15. Vigilar Líderes Culturales."
+    },
+    {
+      "nombre": "Fundación MAPFRE — Convocatorias / KBr Photo Award",
+      "url": "https://www.fundacionmapfre.org/premios-ayudas/convocatorias/",
+      "tipo": "fundacion_privada",
+      "alcance": "global",
+      "disciplinas": [
+        "fotografia"
+      ],
+      "frecuencia_revision": "semanal",
+      "activa": true,
+      "ultima_revision": "2026-12-13",
+      "estado": "ok",
+      "origen": "investigacion",
+      "notas": "KBr Photo Award bienal internacional, 25.000 € + exposición Barcelona/Madrid; III ed. 2025 cerrada."
+    },
+    {
+      "nombre": "Fundación Telefónica — Premios Tecnológicos (Arte digital)",
+      "url": "https://www.fundaciontelefonica.com/premios-tecnologicos/",
+      "tipo": "fundacion_privada",
+      "alcance": "espana",
+      "disciplinas": [
+        "arte_digital"
+      ],
+      "frecuencia_revision": "semanal",
+      "activa": true,
+      "ultima_revision": "2026-12-13",
+      "estado": "ok",
+      "origen": "investigacion",
+      "notas": "Categoría arte digital 25.000 € pero sin autocandidaturas (jurado); vigilar, no cargar como open call."
+    },
+    {
+      "nombre": "Banca March — Arte y cultura",
+      "url": "https://www.bancamarch.es/es/centenario/exposicion-thomas-houseago/",
+      "tipo": "fundacion_privada",
+      "alcance": "espana",
+      "disciplinas": [
+        "arte",
+        "fotografia"
+      ],
+      "frecuencia_revision": "mensual",
+      "activa": true,
+      "ultima_revision": "2026-12-13",
+      "estado": "ok",
+      "origen": "investigacion",
+      "notas": "Exposiciones, colección y patrocinio; premio de fotografía único en 2017, sin calls recurrentes. No confundir con Fundación Juan March."
+    },
+    {
+      "nombre": "On the Move — Deadlines (movilidad y residencias)",
+      "url": "https://www.on-the-move.org/news/deadlines",
+      "tipo": "agregador",
+      "alcance": "europa",
+      "disciplinas": [
+        "arte",
+        "estudio",
+        "arte_digital"
+      ],
+      "frecuencia_revision": "diaria",
+      "activa": true,
+      "ultima_revision": "2026-12-15",
+      "estado": "ok",
+      "origen": "investigacion",
+      "notas": "Red europea de movilidad cultural; deadlines por tipo. Filtrar artes visuales/digital Europa y verificar en el convocante. Revisión 2026-12-15: nuevas candidatas Ligeti (2027-01-10, cargada vigente), OASis Nápoles (23/24 dic, pendiente_verificar) y ren AiR digital (2026-12-31, en verificación oficial). Interwoven descartada: España no elegible. CultureAndHealth: España no elegible."
+    },
+    {
+      "nombre": "Res Artis — Open Calls",
+      "url": "https://resartis.org/open-calls/",
+      "tipo": "agregador",
+      "alcance": "global",
+      "disciplinas": [
+        "arte",
+        "estudio",
+        "arte_digital"
+      ],
+      "frecuencia_revision": "diaria",
+      "activa": true,
+      "ultima_revision": "2026-12-15",
+      "estado": "ok",
+      "origen": "investigacion",
+      "notas": "Red mundial de residencias, listado por deadline. Muchas de pago: filtrar por financiación y verificar bases y coste total. Revisión 2026-12-15: listado dominado por residencias de pago; Haba ArtLab Barcelona (600 €+IVA/mes) descartada por pago sin financiación. Sin call financiada nueva para el perfil."
+    },
+    {
+      "nombre": "Creative Europe — convocatorias de cultura (Comisión Europea)",
+      "url": "https://culture.ec.europa.eu/funding/calls",
+      "tipo": "institucion_eu",
+      "alcance": "europa",
+      "disciplinas": [
+        "arte",
+        "arte_digital"
+      ],
+      "frecuencia_revision": "diaria",
+      "activa": true,
+      "ultima_revision": "2026-12-15",
+      "estado": "falla",
+      "origen": "investigacion",
+      "notas": "Calls oficiales Creative Europe: Culture Moves Europe, plataformas y cooperación. Revisión 2026-12-14: extracción sin listado de convocatorias. Revisión 2026-12-15: extracción sin listado de convocatorias (solo pie de página)."
+    },
+    {
+      "nombre": "Culture Moves Europe — movilidad individual y residencias",
+      "url": "https://culture.ec.europa.eu/culture-moves-europe/call-for-individual-mobility",
+      "tipo": "institucion_eu",
+      "alcance": "europa",
+      "disciplinas": [
+        "arte",
+        "arte_digital"
+      ],
+      "frecuencia_revision": "diaria",
+      "activa": true,
+      "ultima_revision": "2026-12-15",
+      "estado": "ok",
+      "origen": "investigacion",
+      "notas": "Movilidad individual con cortes mensuales y acción de residency hosts; implementa Goethe-Institut, postulación en su portal. Revisión 2026-12-15: movilidad individual reconfirmada, próximo corte 2027-01-31."
+    },
+    {
+      "nombre": "Goethe-Institut — Culture Moves Europe Residency Action",
+      "url": "https://www.goethe.de/en/kul/foe/cmr.html",
+      "tipo": "instituto_cultural",
+      "alcance": "europa",
+      "disciplinas": [
+        "arte",
+        "arte_digital"
+      ],
+      "frecuencia_revision": "diaria",
+      "activa": true,
+      "ultima_revision": "2026-12-15",
+      "estado": "ok",
+      "origen": "investigacion",
+      "notas": "Implementador de la acción de residencias (hosts). Residencias propias suelen exigir residencia en Alemania. Revisión 2026-12-15: Residency Action para hosts hasta 2027-01-18 (organizaciones, no artistas)."
+    },
+    {
+      "nombre": "Culture Action Europe — proyectos y plataformas",
+      "url": "https://cultureactioneurope.org/projects/",
+      "tipo": "red_cultural",
+      "alcance": "europa",
+      "disciplinas": [
+        "arte",
+        "arte_digital"
+      ],
+      "frecuencia_revision": "semanal",
+      "activa": true,
+      "ultima_revision": "2026-12-13",
+      "estado": "ok",
+      "origen": "investigacion",
+      "notas": "Relevante por CultureAndHealth Platform (grants para artistas) y proyectos europeos."
+    },
+    {
+      "nombre": "CultureAndHealth Platform — open calls",
+      "url": "https://www.cultureandhealth.eu/calls/european-call-for-projects-in-culture-and-health-2/",
+      "tipo": "plataforma_europea",
+      "alcance": "europa",
+      "disciplinas": [
+        "arte",
+        "arte_digital"
+      ],
+      "frecuencia_revision": "diaria",
+      "activa": true,
+      "ultima_revision": "2026-12-15",
+      "estado": "ok",
+      "origen": "investigacion",
+      "notas": "Grants cultura-salud con socio no cultural; vigilar call nacional de España (la europea no incluye España como país de implementación). Revisión 2026-12-15: call europea Stage 1 hasta 2027-01-31, pero España no está entre los países de implementación ni vecinos elegibles; no cargada."
+    },
+    {
+      "nombre": "European Cultural Foundation — Open Calls",
+      "url": "https://culturalfoundation.eu/communities/open-calls/",
+      "tipo": "fundacion_europea",
+      "alcance": "europa",
+      "disciplinas": [
+        "arte",
+        "arte_digital"
+      ],
+      "frecuencia_revision": "semanal",
+      "activa": true,
+      "ultima_revision": "2026-12-13",
+      "estado": "ok",
+      "origen": "investigacion",
+      "notas": "Fellowships y grants europeos; al 2026-12-13 sin call abierta vigente para este perfil."
+    },
+    {
+      "nombre": "EUNIC / European Spaces of Culture",
+      "url": "https://europeanspacesofculture.eu/news",
+      "tipo": "red_cultural",
+      "alcance": "global",
+      "disciplinas": [
+        "arte",
+        "arte_digital"
+      ],
+      "frecuencia_revision": "semanal",
+      "activa": false,
+      "ultima_revision": "2026-12-13",
+      "estado": "pendiente_verificar",
+      "origen": "investigacion",
+      "notas": "Proyectos fuera de la UE vía consorcios; prioridad baja. Verificar URL antes de activar."
+    },
+    {
+      "nombre": "Creatives Unite — open calls CCS",
+      "url": "https://creativesunite.eu/article/our-picks-january-open-calls-for-cultural-and-creative-practice",
+      "tipo": "agregador",
+      "alcance": "europa",
+      "disciplinas": [
+        "arte",
+        "arte_digital"
+      ],
+      "frecuencia_revision": "semanal",
+      "activa": false,
+      "ultima_revision": "2026-12-13",
+      "estado": "pendiente_verificar",
+      "origen": "investigacion",
+      "notas": "Selección mensual de open calls europeas; localizar índice estable y verificar URL antes de activar."
+    },
+    {
+      "nombre": "ArtConnect — Opportunities",
+      "url": "https://www.artconnect.com/opportunities/spain?page=11",
+      "tipo": "agregador",
+      "alcance": "espana",
+      "disciplinas": [
+        "arte",
+        "estudio",
+        "arte_digital"
+      ],
+      "frecuencia_revision": "diaria",
+      "activa": false,
+      "ultima_revision": "2026-12-13",
+      "estado": "pendiente_verificar",
+      "origen": "investigacion",
+      "notas": "Agregador comercial con ruido y residencias de pago; fijar búsqueda estable y verificar antes de activar."
+    },
+    {
+      "nombre": "Trans Europe Halles — red de centros culturales",
+      "url": "https://www.teh.net/",
+      "tipo": "red_cultural",
+      "alcance": "europa",
+      "disciplinas": [
+        "arte",
+        "arte_digital"
+      ],
+      "frecuencia_revision": "semanal",
+      "activa": false,
+      "ultima_revision": "2026-12-13",
+      "estado": "pendiente_verificar",
+      "origen": "investigacion",
+      "notas": "Calls ocasionales vía proyectos; prioridad baja. Verificar antes de activar."
+    },
+    {
+      "nombre": "AIR InSILo — residencia de artistas (Hollabrunn, Austria)",
+      "url": "https://in-silo.com/opencalls",
+      "tipo": "institucion",
+      "alcance": "europa",
+      "disciplinas": [
+        "arte",
+        "arte_digital"
+      ],
+      "frecuencia_revision": "semanal",
+      "activa": true,
+      "ultima_revision": "2026-12-15",
+      "estado": "ok",
+      "origen": "investigacion",
+      "notas": "Añadida el 2026-12-14 vía On the Move/TransArtists, URL verificada. Call 2027 'when the hourless seeps', Stage 1 hasta 2026-12-30. Revisión 2026-12-15: Stage 1 abierto hasta 2026-12-30 en la web oficial."
+    },
+    {
+      "nombre": "ligeti zentrum — Artists and Scientists in Residence (Hamburgo)",
+      "url": "https://ligeti-zentrum.de/residency-2027",
+      "tipo": "institucion",
+      "alcance": "europa",
+      "disciplinas": [
+        "arte",
+        "arte_digital"
+      ],
+      "frecuencia_revision": "semanal",
+      "activa": true,
+      "ultima_revision": "2026-12-15",
+      "estado": "ok",
+      "origen": "investigacion",
+      "notas": "Añadida el 2026-12-15 vía On the Move, URL oficial verificada. Call 2027 «Where Sound Shapes Space» hasta 2027-01-10."
+    },
+    {
+      "nombre": "ren AiR — residencia digital online",
+      "url": "https://www.ren.global/air",
+      "tipo": "institucion",
+      "alcance": "global",
+      "disciplinas": [
+        "arte",
+        "arte_digital"
+      ],
+      "frecuencia_revision": "semanal",
+      "activa": true,
+      "ultima_revision": "2026-12-15",
+      "estado": "ok",
+      "origen": "investigacion",
+      "notas": "Añadida el 2026-12-15 vía On the Move, verificada en la web oficial. Call 2027 hasta 2026-12-31 23:59 EST; no acepta muestras con IA generativa."
+    }
+  ],
+  "plantilla_fuente": {
+    "activa": true,
+    "alcance": "barcelona | cataluna | espana | europa | global",
+    "disciplinas": [
+      "arte",
+      "estudio",
+      "arte_digital"
+    ],
+    "estado": "pendiente_verificar | ok | falla | cambio_estructura",
+    "frecuencia_revision": "diaria",
+    "nombre": "",
+    "notas": "",
+    "origen": "whatsapp_sergio | archivo | link",
+    "tipo": "agregador | institucion | boletin | archivo_sergio | otro",
+    "ultima_revision": null,
+    "url": ""
+  }
+}
